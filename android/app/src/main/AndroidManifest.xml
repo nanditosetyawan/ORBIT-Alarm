@@ -14,7 +14,7 @@
         android:name="android.hardware.sensor.accelerometer"
         android:required="false" />
     <application
-        android:label="ORBIT Alarm"
+        android:label="ORBIT"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

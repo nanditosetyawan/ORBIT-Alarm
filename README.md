@@ -43,20 +43,11 @@ Pilih file APK sesuai arsitektur perangkat Android yang digunakan:
 
 | Varian APK | Arsitektur | Untuk Perangkat Apa |
 |---|---|---|
-| `app-arm64-v8a-release.apk` | **ARMv8 (64-bit)** | **Direkomendasikan** untuk hampir semua HP Android modern keluaran 2017 ke atas. |
-| `app-armeabi-v7a-release.apk` | **ARMv7 (32-bit)** | Untuk HP Android lawas atau perangkat entry-level yang masih menggunakan sistem 32-bit. |
-| `app-x86_64-release.apk` | **x86_64 (64-bit)** | Untuk emulator Android di PC/Laptop, tablet, atau Chromebook berbasis prosesor x86_64. |
-| `app-release.apk` | **Universal** | Berisi seluruh arsitektur; pilih ini jika ragu jenis prosesor HP yang digunakan. |
+| `ORBIT-arm64-v8a-release.apk` | **ARMv8 (64-bit)** | **Direkomendasikan** untuk hampir semua HP Android modern keluaran 2017 ke atas. |
+| `ORBIT-armeabi-v7a-release.apk` | **ARMv7 (32-bit)** | Untuk HP Android lawas atau perangkat entry-level yang masih menggunakan sistem 32-bit. |
+| `ORBIT-x86_64-release.apk` | **x86_64 (64-bit)** | Untuk emulator Android di PC/Laptop, tablet, atau Chromebook berbasis prosesor x86_64. |
+| `ORBIT-universal-release.apk` | **Universal** | Berisi seluruh arsitektur; pilih ini jika ragu jenis prosesor HP yang digunakan. |
 
 ### Catatan Perizinan Android
 
 Saat pertama kali dibuka, ORBIT akan meminta izin **Notifikasi**, **Alarm Tepat Waktu**, **Full-Screen Intent**, dan **Akses Audio** agar alarm, timer, dan pemilih file suara dapat bekerja penuh. Pada beberapa merek HP dengan pembatasan baterai ketat, izinkan ORBIT berjalan di latar belakang melalui pengaturan baterai perangkat.
-
-## Menjalankan dari Source
-
-```bash
-flutter pub get
-flutter analyze
-flutter test
-flutter run
-```
