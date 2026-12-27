@@ -4,7 +4,10 @@
 
 # ORBIT
 
-[Bahasa Indonesia](README.md) | **English**
+<p>
+  <a href="README.md"><img src="https://img.shields.io/badge/Bahasa_Indonesia-2A2A2A?style=for-the-badge" alt="Bahasa Indonesia" /></a>
+  <img src="https://img.shields.io/badge/English-FF5A4E?style=for-the-badge" alt="English" />
+</p>
 
 An Android alarm, stopwatch, and timer app built with Flutter featuring precise system scheduling, custom audio per alarm, and language & theme controls.
 
