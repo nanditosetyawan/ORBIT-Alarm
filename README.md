@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="assets/icon/orbit-icon-1024.png" alt="ORBIT Alarm Icon" width="120" />
+<img src="assets/icon/orbit-icon-1024.png" alt="ORBIT Icon" width="120" />
 
-# ORBIT Alarm
+# ORBIT
+
+**Bahasa Indonesia** | [English](README.en.md)
 
 Aplikasi alarm, stopwatch, dan timer Android berbasis Flutter dengan penjadwalan sistem yang presisi, dukungan audio kustom per alarm, serta kontrol bahasa dan tema.
 
