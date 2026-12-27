@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs>
+<radialGradient id="g" cx=".3" cy=".3" r="1"><stop offset="0" stop-color="#b8f4ff"/><stop offset="1" stop-color="#1593b8"/></radialGradient>
+<mask id="m"><circle cx="88" cy="100" r="80" fill="#fff"/><circle cx="126" cy="80" r="68" fill="#000"/></mask>
+<clipPath id="c"><circle cx="88" cy="100" r="80"/></clipPath></defs>
+<g mask="url(#m)"><circle cx="88" cy="107" r="80" fill="#1593b8"/><circle cx="88" cy="100" r="80" fill="url(#g)"/>
+<ellipse cx="52" cy="54" rx="28" ry="15" fill="#fff" opacity=".5" transform="rotate(-28 52 54)"/>
+<path d="M0 148 Q80 124 170 150 L170 200 L0 200Z" fill="#000" opacity=".13"/></g>
+<circle cx="44.4" cy="104" r="4.4" fill="#26202a"/><circle cx="71.6" cy="104" r="4.4" fill="#26202a"/><path d="M47.6 114.4 Q58 124.8 68.4 114.4" stroke="#26202a" stroke-width="3.6" fill="none" stroke-linecap="round"/><ellipse cx="32.4" cy="115.2" rx="8.0" ry="4.4" fill="#ff9d9d" opacity=".7"/><ellipse cx="83.6" cy="115.2" rx="8.0" ry="4.4" fill="#ff9d9d" opacity=".7"/></svg>
